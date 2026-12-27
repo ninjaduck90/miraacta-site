@@ -88,6 +88,12 @@
     h3 { font-size: 1.1rem; font-weight: 650; margin: 0 0 0.4rem; }
     .steps p, .features p { margin: 0; color: var(--slate); }
 
+    /* Bilder aus der App */
+    .screens { display: grid; grid-template-columns: repeat(2, minmax(0, 17rem)); justify-content: center; gap: 2.5rem 6rem; margin-top: 4rem; }
+    .screens figure { margin: 0; }
+    .screens img { display: block; width: 100%; height: auto; border: 0.45rem solid var(--ink); border-radius: 2.6rem; }
+    .screens figcaption { color: var(--slate); font-size: 0.95rem; text-align: center; margin-top: 1rem; }
+
     .band { background: var(--mist); }
     .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 4rem; margin: 0; }
     .features div { max-width: 30rem; }
@@ -122,6 +128,8 @@
       .hero { padding: 1.5rem 0 3.5rem; }
       .steps, .features { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
       section { padding: 3.2rem 0; }
+      .screens { gap: 1.2rem; margin-top: 2.8rem; }
+      .screens img { border-width: 0.3rem; border-radius: 1.6rem; }
       .folder { margin-top: 1.4rem; }
     }
   </style>
@@ -188,6 +196,16 @@
             <p>Search for a word that appears anywhere in the document, or filter by tags. The recognized text of every page is searchable.</p>
           </li>
         </ol>
+        <div class="screens">
+          <figure>
+            <img src="images/app-liste.webp" width="720" height="1565" loading="lazy" alt="Miraacta on iPhone: document list grouped by month, with labels for paid and overdue invoices">
+            <figcaption>All documents grouped by month, invoices with status and amount (shown in German)</figcaption>
+          </figure>
+          <figure>
+            <img src="images/app-suche.webp" width="720" height="1565" loading="lazy" alt="Miraacta on iPhone: a search for “Nordlicht” finds two invoices">
+            <figcaption>One search word is enough: two invoices found, one of them overdue (shown in German)</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
